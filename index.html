@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3/brython.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3/brython_stdlib.js"></script>
+    <style>
+        body { text-align: center; font-family: Arial; background-color: #333; color: white; margin-top: 50px; }
+        canvas { border: 3px solid #555; background-color: #87CEEB; touch-action: none; cursor: crosshair; }
+        .stats { font-size: 20px; margin-bottom: 10px; }
+    </style>
+</head>
+<body onload="brython()">
+    <h1>我的憤怒鳥 Python 遊戲</h1>
+    <div class="stats">
+        分數: <span id="score_display">0</span> | 
+        剩餘次數: <span id="shots_remaining">10</span>
+    </div>
+    
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+
+    <script type="python" src="game.py"></script>
+</body>
+</html>
